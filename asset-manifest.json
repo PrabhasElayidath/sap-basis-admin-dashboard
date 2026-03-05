@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sap-basis-admin-dashboard/static/css/main.e6c13ad2.css",
+    "main.js": "/sap-basis-admin-dashboard/static/js/main.232ee83e.js",
+    "static/js/453.2b6a3ba2.chunk.js": "/sap-basis-admin-dashboard/static/js/453.2b6a3ba2.chunk.js",
+    "index.html": "/sap-basis-admin-dashboard/index.html",
+    "main.e6c13ad2.css.map": "/sap-basis-admin-dashboard/static/css/main.e6c13ad2.css.map",
+    "main.232ee83e.js.map": "/sap-basis-admin-dashboard/static/js/main.232ee83e.js.map",
+    "453.2b6a3ba2.chunk.js.map": "/sap-basis-admin-dashboard/static/js/453.2b6a3ba2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.232ee83e.js"
+  ]
+}
